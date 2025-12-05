@@ -11,7 +11,7 @@ require (
 	github.com/ngerakines/auroraops v0.0.0-20180331231444-efff3224a87e
 	github.com/pelletier/go-toml v1.4.0
 	github.com/pkg/errors v0.8.1 // indirect
-	github.com/sirupsen/logrus v1.4.2 // indirect
+	github.com/sirupsen/logrus v1.8.3 // indirect
 	github.com/woufrous/sunpos v0.0.0-20150918170232-48da2189f05a
 	gopkg.in/tomb.v2 v2.0.0-20161208151619-d5d1b5820637 // indirect
 )
